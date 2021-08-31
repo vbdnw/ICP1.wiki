@@ -35,11 +35,18 @@
 
 * To add a new problem to the repository, go to the Issues tab and add a new issue. Fill in the details about the issue you want to upload to the repository.
 
+![](https://github.com/vbdnw/ICP1/blob/main/Documentation/Screenshot%20(270).png)
+
 * Perform fetch to the remote Github from the local machine.
 
 ![](https://github.com/vbdnw/ICP1/blob/03e56a8c2dbd783b2db41a0321ce2273050b4d40/Documentation/Screenshot%20(262).png)
 
 * Click on the fork in the existing repository to perform a fork, and the repository will appear on Github's dashboard.
 
-![]()
+![](https://github.com/vbdnw/ICP1/blob/89a80e8693fbdc8b14af3d3dc20148977f0019c0/Documentation/Screenshot%20(267).png)
+![](https://github.com/vbdnw/ICP1/blob/main/Documentation/Screenshot%20(266).png)
+![](https://github.com/vbdnw/ICP1/blob/main/Documentation/Screenshot%20(268).png)
+
+* On the repository, you can see the folders and modifications you've made.
+![](https://github.com/vbdnw/ICP1/blob/main/Documentation/Screenshot%20(269).png)
 
